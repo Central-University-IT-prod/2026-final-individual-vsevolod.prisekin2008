@@ -1,0 +1,442 @@
+{
+  "categoriesPool": [
+    {
+      "id": "pool_js_basic",
+      "title": "Основы JS",
+      "questions": [
+        { "id": "q-js-100", "text": "Какой тип данных возвращает оператор typeof null?", "answer": "object", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-js-200", "text": "Как называется функция, которая вызывает сама себя?", "answer": "Рекурсия", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-js-300", "text": "Какой метод используется для добавления элемента в конец массива?", "answer": "push", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-js-400", "text": "Что выведет console.log(0.1 + 0.2 === 0.3)?", "answer": "false", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-js-500", "text": "Как называется замыкание по-английски?", "answer": "Closure", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_react",
+      "title": "React",
+      "questions": [
+        { "id": "q-react-100", "text": "Как называется хук для управления состоянием?", "answer": "useState", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-react-200", "text": "Что возвращает компонент React?", "answer": "JSX", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-react-300", "text": "Какой хук используется для побочных эффектов?", "answer": "useEffect", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-react-400", "text": "Как передать данные от родителя к ребенку?", "answer": "Props", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-react-500", "text": "Назовите библиотеку для управления формами, начинающуюся на F.", "answer": "Formik", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_css",
+      "title": "CSS",
+      "questions": [
+        { "id": "q-css-100", "text": "Какое свойство меняет цвет текста?", "answer": "color", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-css-200", "text": "Как сделать текст жирным?", "answer": "font-weight", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-css-300", "text": "Какое значение display используется для флексбоксов?", "answer": "flex", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-css-400", "text": "Как называется отступ внутри элемента?", "answer": "padding", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-css-500", "text": "Единица измерения, зависящая от размера шрифта корневого элемента.", "answer": "rem", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_internet",
+      "title": "Интернет",
+      "questions": [
+        { "id": "q-int-100", "text": "Расшифруйте HTML.", "answer": "HyperText Markup Language", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-int-200", "text": "Протокол безопасной передачи данных.", "answer": "HTTPS", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-int-300", "text": "Устройство, соединяющее сети.", "answer": "Роутер", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-int-400", "text": "Код ответа сервера 'Не найдено'.", "answer": "404", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-int-500", "text": "Уникальный адрес ресурса в интернете.", "answer": "URL", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_tools",
+      "title": "Инструменты",
+      "questions": [
+        { "id": "q-tools-100", "text": "Система контроля версий.", "answer": "Git", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-tools-200", "text": "Пакетный менеджер для Node.js.", "answer": "npm", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-tools-300", "text": "Редактор кода от Microsoft.", "answer": "VS Code", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-tools-400", "text": "Инструмент для сборки проектов (на V).", "answer": "Vite", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-tools-500", "text": "Контейнеризация приложений.", "answer": "Docker", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_general",
+      "title": "Общее",
+      "questions": [
+        { "id": "q-gen-100", "text": "Сколько бит в байте?", "answer": "8", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-gen-200", "text": "Язык запросов к базам данных.", "answer": "SQL", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-gen-300", "text": "Операционная система с пингвином.", "answer": "Linux", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-gen-400", "text": "Двоичная система счисления состоит из 0 и ...?", "answer": "1", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-gen-500", "text": "Устройство вывода визуальной информации.", "answer": "Монитор", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_js_adv",
+      "title": "Продвинутый JS",
+      "questions": [
+        { "id": "q-jsa-100", "text": "Какой метод превращает JSON в строку?", "answer": "JSON.stringify", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-jsa-200", "text": "Ключевое слово для создания класса.", "answer": "class", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-jsa-300", "text": "Как называется объект, на который ссылается this?", "answer": "Контекст", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-jsa-400", "text": "Асинхронная функция возвращает...", "answer": "Promise", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-jsa-500", "text": "Новый примитивный тип данных для уникальных идентификаторов.", "answer": "Symbol", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_algo",
+      "title": "Алгоритмы",
+      "questions": [
+        { "id": "q-algo-100", "text": "Структура данных LIFO.", "answer": "Стек", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-algo-200", "text": "Структура данных FIFO.", "answer": "Очередь", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-algo-300", "text": "Сложность бинарного поиска.", "answer": "O(log n)", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-algo-400", "text": "Алгоритм сортировки 'Пузырьком'.", "answer": "Bubble sort", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-algo-500", "text": "Граф без циклов.", "answer": "Дерево", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_browser",
+      "title": "Браузер",
+      "questions": [
+        { "id": "q-br-100", "text": "Объектная модель документа.", "answer": "DOM", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-br-200", "text": "Хранилище данных в браузере (не исчезает при закрытии).", "answer": "localStorage", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-br-300", "text": "Всплывающее окно с сообщением.", "answer": "alert", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-br-400", "text": "Событие отправки формы.", "answer": "submit", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-br-500", "text": "API для рисования 2D и 3D графики.", "answer": "Canvas", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_ts",
+      "title": "TypeScript",
+      "questions": [
+        { "id": "q-ts-100", "text": "Тип для 'чего угодно'.", "answer": "any", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ts-200", "text": "Как описать форму объекта?", "answer": "interface", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ts-300", "text": "Тип, который никогда не происходит.", "answer": "never", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ts-400", "text": "Объединение типов через |.", "answer": "Union", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ts-500", "text": "Утилита для создания типа с необязательными полями.", "answer": "Partial", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_history",
+      "title": "История IT",
+      "questions": [
+        { "id": "q-hist-100", "text": "Создатель Linux.", "answer": "Линус Торвальдс", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-hist-200", "text": "Компания, создавшая iPhone.", "answer": "Apple", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-hist-300", "text": "Год создания биткоина (примерно).", "answer": "2009", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-hist-400", "text": "Кто купил GitHub?", "answer": "Microsoft", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-hist-500", "text": "Первый программист в истории.", "answer": "Ада Лавлейс", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_memes",
+      "title": "Мемы IT",
+      "questions": [
+        { "id": "q-meme-100", "text": "Что нужно сделать, если код не работает? (классический совет)", "answer": "Перезагрузить", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-meme-200", "text": "Самая популярная клавиша для выхода из Vim.", "answer": "Escape", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-meme-300", "text": "Какой зверь является маскотом языка Go?", "answer": "Суслик", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-meme-400", "text": "Название самого известного сайта для поиска ответов (на S).", "answer": "Stack Overflow", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-meme-500", "text": "Что говорят программисты, когда код работает только у них?", "answer": "На моей машине работает", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_microservices",
+      "title": "Микросервисы",
+      "questions": [
+        { "id": "q-ms-100", "text": "Архитектурный паттерн, где приложение разбито на мелкие службы.", "answer": "Микросервисы", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ms-200", "text": "Протокол для эффективного взаимодействия микросервисов (от Google).", "answer": "gRPC", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ms-300", "text": "Паттерн для обеспечения согласованности данных в распределенных системах.", "answer": "Saga", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ms-400", "text": "Инструмент для оркестрации контейнеров (на K).", "answer": "Kubernetes", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ms-500", "text": "Что означает буква A в аббревиатуре CAP-теоремы?", "answer": "Availability", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_security",
+      "title": "Безопасность",
+      "questions": [
+        { "id": "q-sec-100", "text": "Тип атаки, заключающийся в подмене SQL-запроса.", "answer": "SQL Injection", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-sec-200", "text": "Протокол авторизации, использующий токены.", "answer": "OAuth 2.0", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-sec-300", "text": "Аббревиатура JSON Web Token.", "answer": "JWT", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-sec-400", "text": "Метод хеширования паролей, начинающийся на B.", "answer": "bcrypt", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-sec-500", "text": "Политика безопасности, ограничивающая загрузку ресурсов (на C).", "answer": "CSP", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_databases_adv",
+      "title": "Базы данных+",
+      "questions": [
+        { "id": "q-db-100", "text": "Что означает буква D в аббревиатуре ACID?", "answer": "Durability", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-db-200", "text": "Тип БД, к которым относятся MongoDB и Redis.", "answer": "NoSQL", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-db-300", "text": "Популярная реляционная БД с открытым кодом (на P).", "answer": "PostgreSQL", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-db-400", "text": "Процесс устранения избыточности данных.", "answer": "Нормализация", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-db-500", "text": "Механизм для ускорения поиска в таблице.", "answer": "Индекс", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_space",
+      "title": "Космос IT",
+      "questions": [
+        { "id": "q-sp-100", "text": "Название языка программирования, созвучное со спутником Юпитера.", "answer": "Io", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-sp-200", "text": "Как называется марсоход NASA, приземлившийся в 2021 году?", "answer": "Perseverance", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-sp-300", "text": "Компания Илона Маска, занимающаяся космосом.", "answer": "SpaceX", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-sp-400", "text": "Название первого искусственного спутника Земли.", "answer": "Спутник-1", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-sp-500", "text": "Язык программирования, на котором написана большая часть софта для Apollo 11.", "answer": "Assembly", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_cinema",
+      "title": "Кино и IT",
+      "questions": [
+        { "id": "q-mov-100", "text": "Фильм про создание Facebook.", "answer": "Социальная сеть", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-mov-200", "text": "Имя главного героя в фильме 'Матрица'.", "answer": "Нео", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-mov-300", "text": "Как звали суперкомпьютер в фильме 'Космическая одиссея 2001'?", "answer": "HAL 9000", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-mov-400", "text": "Мультфильм про робота-мусорщика в будущем.", "answer": "ВАЛЛ-И", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-mov-500", "text": "Как называется город, в котором происходит действие фильма 'Бегущий по лезвию'?", "answer": "Лос-Анджелес", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_gaming",
+      "title": "Геймдев",
+      "questions": [
+        { "id": "q-game-100", "text": "Самый популярный игровой движок (на U).", "answer": "Unity", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-game-200", "text": "Движок от Epic Games.", "answer": "Unreal Engine", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-game-300", "text": "Как называется сервис цифровой дистрибуции игр от Valve?", "answer": "Steam", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-game-400", "text": "Язык программирования, основной для разработки на Unity.", "answer": "C#", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-game-500", "text": "Первая в мире видеоигра (популярная), имитирующая настольный теннис.", "answer": "Pong", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_frameworks",
+      "title": "Фреймворки",
+      "questions": [
+        { "id": "q-fw-100", "text": "Фреймворк от Google на языке Dart.", "answer": "Flutter", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-fw-200", "text": "Прогрессивный фреймворк, созданный Эваном Ю.", "answer": "Vue.js", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-fw-300", "text": "Фреймворк, использующий компиляцию вместо Virtual DOM (на S).", "answer": "Svelte", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-fw-400", "text": "Популярный PHP фреймворк (на L).", "answer": "Laravel", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-fw-500", "text": "Python фреймворк для 'перфекционистов с дедлайнами'.", "answer": "Django", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_mobile",
+      "title": "Мобайл",
+      "questions": [
+        { "id": "q-mob-100", "text": "Язык программирования для iOS от Apple.", "answer": "Swift", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-mob-200", "text": "Современный язык для разработки под Android.", "answer": "Kotlin", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-mob-300", "text": "Технология Facebook для кроссплатформенной разработки.", "answer": "React Native", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-mob-400", "text": "Как называется магазин приложений для Android?", "answer": "Google Play", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-mob-500", "text": "Название первой версии Android (на букву A).", "answer": "Alpha", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_languages",
+      "title": "Языки",
+      "questions": [
+        { "id": "q-lang-100", "text": "Язык программирования, названный в честь змеи (но не совсем).", "answer": "Python", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-lang-200", "text": "Язык программирования, на котором написан системный софт и игры (C с плюсами).", "answer": "C++", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-lang-300", "text": "Старый язык программирования, название которого расшифровывается как COmmon Business-Oriented Language.", "answer": "COBOL", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-lang-400", "text": "Язык программирования от Microsoft, похожий на Java.", "answer": "C#", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-lang-500", "text": "Системный язык от Mozilla, ориентированный на безопасность памяти.", "answer": "Rust", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_ai",
+      "title": "ИИ и Данные",
+      "questions": [
+        { "id": "q-ai-100", "text": "Как расшифровывается AI?", "answer": "Artificial Intelligence", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ai-200", "text": "Самый популярный чат-бот от OpenAI.", "answer": "ChatGPT", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ai-300", "text": "Библиотека для машинного обучения от Google.", "answer": "TensorFlow", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ai-400", "text": "Как называется тест на способность машины проявлять интеллект?", "answer": "Тест Тьюринга", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ai-500", "text": "Архитектура нейросетей, лежащая в основе GPT (на T).", "answer": "Transformer", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_os",
+      "title": "ОС",
+      "questions": [
+        { "id": "q-os-100", "text": "Самая популярная ОС для ПК от Microsoft.", "answer": "Windows", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-os-200", "text": "Ядро, лежащее в основе Android и Ubuntu.", "answer": "Linux", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-os-300", "text": "Как называется ОС от Apple для компьютеров?", "answer": "macOS", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-os-400", "text": "Команда в Linux для получения прав суперпользователя.", "answer": "sudo", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-os-500", "text": "Файловая система, используемая в Windows по умолчанию.", "answer": "NTFS", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_hardware",
+      "title": "Железо",
+      "questions": [
+        { "id": "q-hw-100", "text": "Центральный процессор (аббревиатура).", "answer": "CPU", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-hw-200", "text": "Оперативная память (аббревиатура).", "answer": "RAM", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-hw-300", "text": "Видеокарта (аббревиатура).", "answer": "GPU", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-hw-400", "text": "Основная плата компьютера, к которой всё подключается.", "answer": "Материнская плата", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-hw-500", "text": "Тип накопителя, который быстрее HDD.", "answer": "SSD", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_python",
+      "title": "Python",
+      "questions": [
+        { "id": "q-py-100", "text": "Как называется стандартный менеджер пакетов в Python?", "answer": "pip", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-py-200", "text": "Ключевое слово для определения функции.", "answer": "def", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-py-300", "text": "Тип данных для неизменяемого списка.", "answer": "tuple", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-py-400", "text": "Метод для добавления элемента в конец списка.", "answer": "append", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-py-500", "text": "Магический метод для инициализации объекта класса.", "answer": "__init__", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_go",
+      "title": "Go",
+      "questions": [
+        { "id": "q-go-100", "text": "Как называются легковесные потоки в Go?", "answer": "Горутины", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-go-200", "text": "Механизм для передачи данных между горутинами.", "answer": "Каналы", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-go-300", "text": "Ключевое слово для отложенного вызова функции.", "answer": "defer", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-go-400", "text": "Что возвращает функция, если в ней произошла критическая ошибка?", "answer": "panic", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-go-500", "text": "Скомпилированный файл в Go имеет расширение...", "answer": "exe", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_networking",
+      "title": "Сети",
+      "questions": [
+        { "id": "q-net-100", "text": "Уникальный адрес компьютера в сети.", "answer": "IP-адрес", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-net-200", "text": "Протокол для получения IP-адреса по доменному имени.", "answer": "DNS", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-net-300", "text": "Стандартный порт для HTTP.", "answer": "80", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-net-400", "text": "На каком уровне модели OSI работает IP?", "answer": "Сетевой", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-net-500", "text": "Протокол 'с рукопожатием' для надежной передачи данных.", "answer": "TCP", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_testing",
+      "title": "Тестирование",
+      "questions": [
+        { "id": "q-test-100", "text": "Тестирование отдельных компонентов кода.", "answer": "Юнит-тестирование", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-test-200", "text": "Тестирование системы без знания внутреннего устройства.", "answer": "Черный ящик", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-test-300", "text": "Как называется библиотека для тестирования в React (на J)?", "answer": "Jest", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-test-400", "text": "Проверка того, что старые баги не появились снова.", "answer": "Регрессионное тестирование", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-test-500", "text": "Методология разработки через тестирование.", "answer": "TDD", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_frontend_tools",
+      "title": "Фронтенд Тулзы",
+      "questions": [
+        { "id": "q-ft-100", "text": "Линтер для JavaScript.", "answer": "ESLint", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ft-200", "text": "Инструмент для форматирования кода.", "answer": "Prettier", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ft-300", "text": "Сборщик модулей, предшественник Vite.", "answer": "Webpack", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ft-400", "text": "Расширение Chrome для отладки React.", "answer": "React DevTools", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ft-500", "text": "Библиотека для написания CSS в JS (на S).", "answer": "Styled Components", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_backend_tools",
+      "title": "Бэкенд Тулзы",
+      "questions": [
+        { "id": "q-bt-100", "text": "Среда выполнения JS на сервере.", "answer": "Node.js", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-bt-200", "text": "Популярный веб-фреймворк для Node.js.", "answer": "Express", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-bt-300", "text": "Инструмент для тестирования API (на P).", "answer": "Postman", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-bt-400", "text": "Что означает буква M в стеке MERN?", "answer": "MongoDB", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-bt-500", "text": "Технология для создания real-time соединений (на S).", "answer": "Socket.io", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_soft_skills",
+      "title": "Soft Skills",
+      "questions": [
+        { "id": "q-ss-100", "text": "Методология гибкой разработки программного обеспечения.", "answer": "Agile", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ss-200", "text": "Короткая ежедневная встреча команды.", "answer": "Daily / Stand-up", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ss-300", "text": "Процесс проверки кода коллегами.", "answer": "Code Review", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ss-400", "text": "Как называется доска для задач (на T)?", "answer": "Trello", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ss-500", "text": "Способность понимать свои и чужие эмоции.", "answer": "Эмоциональный интеллект", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_crypto",
+      "title": "Криптография",
+      "questions": [
+        { "id": "q-cr-100", "text": "Первая и самая известная криптовалюта.", "answer": "Bitcoin", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-cr-200", "text": "Распределенный реестр данных.", "answer": "Блокчейн", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-cr-300", "text": "Тип шифрования с двумя ключами: публичным и приватным.", "answer": "Асимметричное", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-cr-400", "text": "Процесс создания новых блоков в блокчейне.", "answer": "Майнинг", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-cr-500", "text": "Уникальный цифровой сертификат на блокчейне.", "answer": "NFT", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_devops",
+      "title": "DevOps",
+      "questions": [
+        { "id": "q-do-100", "text": "Непрерывная интеграция и доставка (аббревиатура).", "answer": "CI/CD", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-do-200", "text": "Инструмент автоматизации инфраструктуры (на A).", "answer": "Ansible", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-do-300", "text": "Как называется подход 'Инфраструктура как код'?", "answer": "IaC", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-do-400", "text": "Популярный инструмент для мониторинга (на G).", "answer": "Grafana", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-do-500", "text": "Инструмент для управления логами (на E).", "answer": "ELK Stack", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_cloud",
+      "title": "Облака",
+      "questions": [
+        { "id": "q-cl-100", "text": "Облачная платформа от Amazon.", "answer": "AWS", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-cl-200", "text": "Облако от Microsoft.", "answer": "Azure", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-cl-300", "text": "Модель 'Программное обеспечение как сервис'.", "answer": "SaaS", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-cl-400", "text": "Технология виртуализации на уровне ОС.", "answer": "Контейнеризация", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-cl-500", "text": "Безсерверные вычисления в AWS.", "answer": "Lambda", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_uxui",
+      "title": "UX/UI",
+      "questions": [
+        { "id": "q-ux-100", "text": "Инструмент для дизайна интерфейсов №1.", "answer": "Figma", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ux-200", "text": "Что означает буква U в аббревиатуре UI?", "answer": "User", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ux-300", "text": "Схематичное представление интерфейса без дизайна.", "answer": "Вайрфрейм / Wireframe", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ux-400", "text": "Метод сравнения двух вариантов интерфейса.", "answer": "A/B тестирование", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ux-500", "text": "Система правил и компонентов для создания интерфейсов.", "answer": "Дизайн-система", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_linux",
+      "title": "Linux CMD",
+      "questions": [
+        { "id": "q-lc-100", "text": "Команда для вывода текущей директории.", "answer": "pwd", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-lc-200", "text": "Команда для создания новой папки.", "answer": "mkdir", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-lc-300", "text": "Команда для поиска текста в файлах.", "answer": "grep", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-lc-400", "text": "Команда для изменения прав доступа к файлу.", "answer": "chmod", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-lc-500", "text": "Команда для просмотра содержимого файла.", "answer": "cat", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_blitz",
+      "title": "Блиц Вопросы",
+      "questions": [
+        { "id": "q-blitz-100", "text": "Блиц: Основы JavaScript", "answer": "", "value": 100, "type": "blitz", "isAnswered": false, "blitzTimeLimit": 60, "subQuestions": [
+          { "text": "Какой тип данных возвращает typeof null?", "answer": "object" },
+          { "text": "Как называется функция, вызывающая сама себя?", "answer": "Рекурсия" },
+          { "text": "Какой метод добавляет элемент в конец массива?", "answer": "push" }
+        ]},
+        { "id": "q-blitz-200", "text": "Блиц: React Хуки", "answer": "", "value": 200, "type": "blitz", "isAnswered": false, "blitzTimeLimit": 60, "subQuestions": [
+          { "text": "Хук для управления состоянием?", "answer": "useState" },
+          { "text": "Хук для побочных эффектов?", "answer": "useEffect" },
+          { "text": "Хук для контекста?", "answer": "useContext" }
+        ]},
+        { "id": "q-blitz-300", "text": "Блиц: CSS Свойства", "answer": "", "value": 300, "type": "blitz", "isAnswered": false, "blitzTimeLimit": 60, "subQuestions": [
+          { "text": "Свойство для цвета текста?", "answer": "color" },
+          { "text": "Свойство для жирного текста?", "answer": "font-weight" },
+          { "text": "Свойство для внутренних отступов?", "answer": "padding" }
+        ]},
+        { "id": "q-blitz-400", "text": "Блиц: Интернет Протоколы", "answer": "", "value": 400, "type": "blitz", "isAnswered": false, "blitzTimeLimit": 60, "subQuestions": [
+          { "text": "Протокол безопасной передачи?", "answer": "HTTPS" },
+          { "text": "Протокол получения IP по домену?", "answer": "DNS" },
+          { "text": "Протокол с 'рукопожатием'?", "answer": "TCP" }
+        ]},
+        { "id": "q-blitz-500", "text": "Блиц: Базы Данных", "answer": "", "value": 500, "type": "blitz", "isAnswered": false, "blitzTimeLimit": 60, "subQuestions": [
+          { "text": "Реляционная БД с открытым кодом?", "answer": "PostgreSQL" },
+          { "text": "Тип БД как MongoDB?", "answer": "NoSQL" },
+          { "text": "Механизм ускорения поиска?", "answer": "Индекс" }
+        ]}
+      ]
+    }
+  ],
+  "finalPool": [
+    { "id": "final-1", "category": "Литература", "text": "Кто написал 'Войну и мир'?", "answer": "Лев Толстой" },
+    { "id": "final-2", "category": "Наука", "text": "Самый легкий химический элемент.", "answer": "Водород" },
+    { "id": "final-3", "category": "Космос", "text": "Как называется наша галактика?", "answer": "Млечный Путь" },
+    { "id": "final-4", "category": "География", "text": "Самый большой океан на Земле.", "answer": "Тихий" },
+    { "id": "final-5", "category": "История", "text": "В каком году произошел первый полет человека в космос?", "answer": "1961" },
+    { "id": "final-6", "category": "Искусство", "text": "Автор картины 'Мона Лиза'.", "answer": "Леонардо да Винчи" },
+    { "id": "final-7", "category": "Кино", "text": "Какой фильм получил первый 'Оскар' за лучший фильм?", "answer": "Крылья" },
+    { "id": "final-8", "category": "Биология", "text": "Как называется процесс получения энергии растениями из света?", "answer": "Фотосинтез" },
+    { "id": "final-9", "category": "Музыка", "text": "Сколько симфоний написал Людвиг ван Бетховен?", "answer": "9" }
+  ]
+}

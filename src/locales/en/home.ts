@@ -1,0 +1,17 @@
+export const home = {
+  title: "BATTLE OF MINDS",
+  title_part1: "Your",
+  title_part2: "Game",
+  subtitle: "Test your knowledge in an exciting quiz!",
+  play: "PLAY",
+  profile: "PROFILE",
+  shop: "SHOP",
+  stats: "STATS",
+  settings: "SETTINGS",
+  rules: "RULES",
+  play_desc: "Create a lobby and invite friends for an intellectual battle",
+  profile_desc: "Manage players and their achievements",
+  shop_desc: "New avatars and decorations for coins",
+  stats_desc: "Game history and global leaderboard",
+  settings_desc: "Sound, interface, and hotkey settings",
+};

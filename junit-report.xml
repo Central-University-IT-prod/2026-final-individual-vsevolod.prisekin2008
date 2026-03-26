@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="39" failures="0" errors="0" time="0.478086665">
+    <testsuite name="tests/unit/hooks/useQuestionTimer.test.tsx" timestamp="2026-02-23T10:52:05.489Z" hostname="MacBook-Pro-Vsevolod.local" tests="2" failures="0" errors="0" skipped="0" time="0.018474125">
+        <testcase classname="tests/unit/hooks/useQuestionTimer.test.tsx" name="useQuestionTimer &gt; should decrement timer when active" time="0.014843042">
+        </testcase>
+        <testcase classname="tests/unit/hooks/useQuestionTimer.test.tsx" name="useQuestionTimer &gt; should call closeQuestion on timeout" time="0.002861625">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/store/game.test.ts" timestamp="2026-02-23T10:52:05.490Z" hostname="MacBook-Pro-Vsevolod.local" tests="4" failures="0" errors="0" skipped="0" time="0.001787041">
+        <testcase classname="tests/unit/store/game.test.ts" name="Game Store Atoms &gt; should initialize gameStatusAtom with default value &quot;lobby&quot;" time="0.000718042">
+        </testcase>
+        <testcase classname="tests/unit/store/game.test.ts" name="Game Store Atoms &gt; should update gameStatusAtom value" time="0.000360625">
+        </testcase>
+        <testcase classname="tests/unit/store/game.test.ts" name="Game Store Atoms &gt; should persist gameStatusAtom to localStorage" time="0.000167958">
+        </testcase>
+        <testcase classname="tests/unit/store/game.test.ts" name="Game Store Atoms &gt; should update questionTimeLeftAtom" time="0.000094292">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/utils/cn.test.ts" timestamp="2026-02-23T10:52:05.490Z" hostname="MacBook-Pro-Vsevolod.local" tests="3" failures="0" errors="0" skipped="0" time="0.004468292">
+        <testcase classname="tests/unit/utils/cn.test.ts" name="cn utility &gt; should merge classes" time="0.003300375">
+        </testcase>
+        <testcase classname="tests/unit/utils/cn.test.ts" name="cn utility &gt; should handle conditionals" time="0.000097958">
+        </testcase>
+        <testcase classname="tests/unit/utils/cn.test.ts" name="cn utility &gt; should resolve tailwind conflicts" time="0.000249459">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/components/ui/Button.test.tsx" timestamp="2026-02-23T10:52:05.490Z" hostname="MacBook-Pro-Vsevolod.local" tests="2" failures="0" errors="0" skipped="0" time="0.109076958">
+        <testcase classname="tests/unit/components/ui/Button.test.tsx" name="Button &gt; renders children correctly" time="0.094574708">
+        </testcase>
+        <testcase classname="tests/unit/components/ui/Button.test.tsx" name="Button &gt; shows loading spinner when isLoading is true" time="0.013397083">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/components/game/GameBoard.test.tsx" timestamp="2026-02-23T10:52:05.490Z" hostname="MacBook-Pro-Vsevolod.local" tests="4" failures="0" errors="0" skipped="0" time="0.05311">
+        <testcase classname="tests/unit/components/game/GameBoard.test.tsx" name="GameBoard &gt; renders categories and questions" time="0.037483292">
+        </testcase>
+        <testcase classname="tests/unit/components/game/GameBoard.test.tsx" name="GameBoard &gt; calls onQuestionClick when a question is clicked" time="0.007491041">
+        </testcase>
+        <testcase classname="tests/unit/components/game/GameBoard.test.tsx" name="GameBoard &gt; does not call onQuestionClick when activePickerId is missing" time="0.004710458">
+        </testcase>
+        <testcase classname="tests/unit/components/game/GameBoard.test.tsx" name="GameBoard &gt; does not call onQuestionClick when question is answered" time="0.002390625">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/components/game/GameCredits.test.tsx" timestamp="2026-02-23T10:52:05.491Z" hostname="MacBook-Pro-Vsevolod.local" tests="4" failures="0" errors="0" skipped="0" time="0.190520542">
+        <testcase classname="tests/unit/components/game/GameCredits.test.tsx" name="GameCredits &gt; renders logo initially" time="0.128034708">
+            <system-err>
+[csstree-match] BREAK after 15000 iterations
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/unit/components/game/GameCredits.test.tsx" name="GameCredits &gt; transitions to crawl text after timeout" time="0.035656083">
+            <system-err>
+[csstree-match] BREAK after 15000 iterations
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/unit/components/game/GameCredits.test.tsx" name="GameCredits &gt; renders correctly with English language" time="0.013242708">
+            <system-err>
+[csstree-match] BREAK after 15000 iterations
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/unit/components/game/GameCredits.test.tsx" name="GameCredits &gt; calls onClose when close button is clicked" time="0.012603375">
+            <system-err>
+[csstree-match] BREAK after 15000 iterations
+
+            </system-err>
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/components/game/GameHeader.test.tsx" timestamp="2026-02-23T10:52:05.491Z" hostname="MacBook-Pro-Vsevolod.local" tests="3" failures="0" errors="0" skipped="0" time="0.039926625">
+        <testcase classname="tests/unit/components/game/GameHeader.test.tsx" name="GameHeader &gt; renders correctly" time="0.022709833">
+        </testcase>
+        <testcase classname="tests/unit/components/game/GameHeader.test.tsx" name="GameHeader &gt; toggles dev mode when button is clicked" time="0.008325333">
+        </testcase>
+        <testcase classname="tests/unit/components/game/GameHeader.test.tsx" name="GameHeader &gt; shows dev controls when devMode is true" time="0.008022">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/utils/game/credits-helpers.test.ts" timestamp="2026-02-23T10:52:05.491Z" hostname="MacBook-Pro-Vsevolod.local" tests="8" failures="0" errors="0" skipped="0" time="0.001697416">
+        <testcase classname="tests/unit/utils/game/credits-helpers.test.ts" name="getPlayerTitle &gt; should return correct titles for winner" time="0.000517375">
+        </testcase>
+        <testcase classname="tests/unit/utils/game/credits-helpers.test.ts" name="getPlayerTitle &gt; should return correct titles for non-winners" time="0.000097625">
+        </testcase>
+        <testcase classname="tests/unit/utils/game/credits-helpers.test.ts" name="getOpeningCrawlText &gt; English Language (en) &gt; should return default scenario for standard victory" time="0.00021075">
+        </testcase>
+        <testcase classname="tests/unit/utils/game/credits-helpers.test.ts" name="getOpeningCrawlText &gt; English Language (en) &gt; should return &quot;Crushing Victory&quot; scenario when diff &gt; 3000" time="0.000081292">
+        </testcase>
+        <testcase classname="tests/unit/utils/game/credits-helpers.test.ts" name="getOpeningCrawlText &gt; English Language (en) &gt; should return &quot;Close Battle&quot; scenario when diff &lt; 1000" time="0.000075375">
+        </testcase>
+        <testcase classname="tests/unit/utils/game/credits-helpers.test.ts" name="getOpeningCrawlText &gt; English Language (en) &gt; should return &quot;Low Score&quot; scenario when winner score &lt; 1000" time="0.000065833">
+        </testcase>
+        <testcase classname="tests/unit/utils/game/credits-helpers.test.ts" name="getOpeningCrawlText &gt; English Language (en) &gt; should return &quot;High Score&quot; scenario when winner score &gt; 10000" time="0.000071709">
+        </testcase>
+        <testcase classname="tests/unit/utils/game/credits-helpers.test.ts" name="getOpeningCrawlText &gt; English Language (en) &gt; should return fallback when no winner provided" time="0.000061708">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/utils/game/formatting.test.ts" timestamp="2026-02-23T10:52:05.492Z" hostname="MacBook-Pro-Vsevolod.local" tests="3" failures="0" errors="0" skipped="0" time="0.001147916">
+        <testcase classname="tests/unit/utils/game/formatting.test.ts" name="formatQuestionValue &gt; should convert number to string" time="0.000424375">
+        </testcase>
+        <testcase classname="tests/unit/utils/game/formatting.test.ts" name="getRandomDelay &gt; should return a number within range" time="0.000111708">
+        </testcase>
+        <testcase classname="tests/unit/utils/game/formatting.test.ts" name="getRandomDelay &gt; should handle same min and max" time="0.000045667">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/components/onboarding/Onboarding.test.tsx" timestamp="2026-02-23T10:52:05.492Z" hostname="MacBook-Pro-Vsevolod.local" tests="4" failures="0" errors="0" skipped="0" time="0.040899083">
+        <testcase classname="tests/unit/components/onboarding/Onboarding.test.tsx" name="Onboarding &gt; renders correctly when active" time="0.028664833">
+        </testcase>
+        <testcase classname="tests/unit/components/onboarding/Onboarding.test.tsx" name="Onboarding &gt; does not render when inactive" time="0.001400292">
+        </testcase>
+        <testcase classname="tests/unit/components/onboarding/Onboarding.test.tsx" name="Onboarding &gt; navigates to next step on click" time="0.006501375">
+        </testcase>
+        <testcase classname="tests/unit/components/onboarding/Onboarding.test.tsx" name="Onboarding &gt; finishes onboarding on skip" time="0.002969916">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/components/common/ErrorBoundary.test.tsx" timestamp="2026-02-23T10:52:05.492Z" hostname="MacBook-Pro-Vsevolod.local" tests="2" failures="0" errors="0" skipped="0" time="0.016978667">
+        <testcase classname="tests/unit/components/common/ErrorBoundary.test.tsx" name="ErrorBoundary &gt; renders children when no error occurs" time="0.01293">
+        </testcase>
+        <testcase classname="tests/unit/components/common/ErrorBoundary.test.tsx" name="ErrorBoundary &gt; renders fallback when error occurs" time="0.003407042">
+        </testcase>
+    </testsuite>
+</testsuites>

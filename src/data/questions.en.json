@@ -1,0 +1,442 @@
+{
+  "categoriesPool": [
+    {
+      "id": "pool_js_basic",
+      "title": "JS Basics",
+      "questions": [
+        { "id": "q-js-100", "text": "What data type does typeof null return?", "answer": "object", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-js-200", "text": "What is a function that calls itself called?", "answer": "Recursion", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-js-300", "text": "Which method adds an element to the end of an array?", "answer": "push", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-js-400", "text": "What does console.log(0.1 + 0.2 === 0.3) output?", "answer": "false", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-js-500", "text": "What is the English term for a function combined with its lexical environment?", "answer": "Closure", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_react",
+      "title": "React",
+      "questions": [
+        { "id": "q-react-100", "text": "What is the hook for state management?", "answer": "useState", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-react-200", "text": "What does a React component return?", "answer": "JSX", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-react-300", "text": "Which hook is used for side effects?", "answer": "useEffect", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-react-400", "text": "How to pass data from parent to child?", "answer": "Props", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-react-500", "text": "Name a form management library starting with F.", "answer": "Formik", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_css",
+      "title": "CSS",
+      "questions": [
+        { "id": "q-css-100", "text": "Which property changes text color?", "answer": "color", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-css-200", "text": "How to make text bold?", "answer": "font-weight", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-css-300", "text": "Which display value is used for flexbox?", "answer": "flex", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-css-400", "text": "What is the space inside an element called?", "answer": "padding", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-css-500", "text": "Unit of measurement depending on root font size.", "answer": "rem", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_internet",
+      "title": "Internet",
+      "questions": [
+        { "id": "q-int-100", "text": "Decipher HTML.", "answer": "HyperText Markup Language", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-int-200", "text": "Protocol for secure data transmission.", "answer": "HTTPS", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-int-300", "text": "Device connecting networks.", "answer": "Router", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-int-400", "text": "Server response code 'Not Found'.", "answer": "404", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-int-500", "text": "Unique address of a resource on the internet.", "answer": "URL", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_tools",
+      "title": "Tools",
+      "questions": [
+        { "id": "q-tools-100", "text": "Version control system.", "answer": "Git", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-tools-200", "text": "Package manager for Node.js.", "answer": "npm", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-tools-300", "text": "Code editor from Microsoft.", "answer": "VS Code", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-tools-400", "text": "Project build tool (starting with V).", "answer": "Vite", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-tools-500", "text": "Application containerization.", "answer": "Docker", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_general",
+      "title": "General",
+      "questions": [
+        { "id": "q-gen-100", "text": "How many bits in a byte?", "answer": "8", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-gen-200", "text": "Query language for databases.", "answer": "SQL", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-gen-300", "text": "Operating system with a penguin.", "answer": "Linux", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-gen-400", "text": "Binary system consists of 0 and ...?", "answer": "1", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-gen-500", "text": "Device for visual information output.", "answer": "Monitor", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_js_adv",
+      "title": "Advanced JS",
+      "questions": [
+        { "id": "q-jsa-100", "text": "Which method converts JSON to string?", "answer": "JSON.stringify", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-jsa-200", "text": "Keyword for creating a class.", "answer": "class", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-jsa-300", "text": "What is the object that 'this' refers to called?", "answer": "Context", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-jsa-400", "text": "Async function returns...", "answer": "Promise", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-jsa-500", "text": "New primitive type for unique identifiers.", "answer": "Symbol", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_algo",
+      "title": "Algorithms",
+      "questions": [
+        { "id": "q-algo-100", "text": "LIFO data structure.", "answer": "Stack", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-algo-200", "text": "FIFO data structure.", "answer": "Queue", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-algo-300", "text": "Complexity of binary search.", "answer": "O(log n)", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-algo-400", "text": "'Bubble' sort algorithm.", "answer": "Bubble sort", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-algo-500", "text": "Graph without cycles.", "answer": "Tree", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_browser",
+      "title": "Browser",
+      "questions": [
+        { "id": "q-br-100", "text": "Document Object Model.", "answer": "DOM", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-br-200", "text": "Browser data storage (persists after closing).", "answer": "localStorage", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-br-300", "text": "Popup window with a message.", "answer": "alert", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-br-400", "text": "Form submission event.", "answer": "submit", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-br-500", "text": "API for drawing 2D and 3D graphics.", "answer": "Canvas", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_ts",
+      "title": "TypeScript",
+      "questions": [
+        { "id": "q-ts-100", "text": "Type for 'anything'.", "answer": "any", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ts-200", "text": "How to describe object shape?", "answer": "interface", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ts-300", "text": "Type that never happens.", "answer": "never", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ts-400", "text": "Union of types via |.", "answer": "Union", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ts-500", "text": "Utility to create type with optional fields.", "answer": "Partial", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_history",
+      "title": "IT History",
+      "questions": [
+        { "id": "q-hist-100", "text": "Creator of Linux.", "answer": "Linus Torvalds", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-hist-200", "text": "Company that created iPhone.", "answer": "Apple", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-hist-300", "text": "Year Bitcoin was created (approx).", "answer": "2009", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-hist-400", "text": "Who bought GitHub?", "answer": "Microsoft", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-hist-500", "text": "First programmer in history.", "answer": "Ada Lovelace", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_memes",
+      "title": "IT Memes",
+      "questions": [
+        { "id": "q-meme-100", "text": "What to do if code doesn't work? (classic advice)", "answer": "Restart", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-meme-200", "text": "Most popular key to exit Vim.", "answer": "Escape", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-meme-300", "text": "Which animal is the Go language mascot?", "answer": "Gopher", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-meme-400", "text": "Name of the most famous site for answers (starting with S).", "answer": "Stack Overflow", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-meme-500", "text": "What do programmers say when code works only for them?", "answer": "Works on my machine", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_microservices",
+      "title": "Microservices",
+      "questions": [
+        { "id": "q-ms-100", "text": "Architecture pattern where app is split into small services.", "answer": "Microservices", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ms-200", "text": "Protocol for efficient microservice interaction (from Google).", "answer": "gRPC", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ms-300", "text": "Pattern for data consistency in distributed systems.", "answer": "Saga", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ms-400", "text": "Container orchestration tool (starting with K).", "answer": "Kubernetes", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ms-500", "text": "What does A stand for in CAP theorem?", "answer": "Availability", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_security",
+      "title": "Security",
+      "questions": [
+        { "id": "q-sec-100", "text": "Attack type involving SQL query injection.", "answer": "SQL Injection", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-sec-200", "text": "Authorization protocol using tokens.", "answer": "OAuth 2.0", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-sec-300", "text": "Abbreviation for JSON Web Token.", "answer": "JWT", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-sec-400", "text": "Password hashing method starting with B.", "answer": "bcrypt", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-sec-500", "text": "Security policy restricting resource loading (starting with C).", "answer": "CSP", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_databases_adv",
+      "title": "Databases+",
+      "questions": [
+        { "id": "q-db-100", "text": "What does D stand for in ACID?", "answer": "Durability", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-db-200", "text": "DB type including MongoDB and Redis.", "answer": "NoSQL", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-db-300", "text": "Popular open-source relational DB (starting with P).", "answer": "PostgreSQL", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-db-400", "text": "Process of eliminating data redundancy.", "answer": "Normalization", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-db-500", "text": "Mechanism to speed up table search.", "answer": "Index", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_space",
+      "title": "Space IT",
+      "questions": [
+        { "id": "q-sp-100", "text": "Programming language name sounding like Jupiter's moon.", "answer": "Io", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-sp-200", "text": "Name of NASA rover landed in 2021?", "answer": "Perseverance", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-sp-300", "text": "Elon Musk's company dealing with space.", "answer": "SpaceX", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-sp-400", "text": "Name of the first artificial Earth satellite.", "answer": "Sputnik 1", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-sp-500", "text": "Programming language used for most Apollo 11 software.", "answer": "Assembly", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_cinema",
+      "title": "Cinema & IT",
+      "questions": [
+        { "id": "q-mov-100", "text": "Movie about creating Facebook.", "answer": "The Social Network", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-mov-200", "text": "Main character name in 'The Matrix'.", "answer": "Neo", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-mov-300", "text": "Name of the supercomputer in '2001: A Space Odyssey'?", "answer": "HAL 9000", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-mov-400", "text": "Cartoon about a trash-collecting robot in the future.", "answer": "WALL-E", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-mov-500", "text": "City where 'Blade Runner' takes place?", "answer": "Los Angeles", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_gaming",
+      "title": "Gamedev",
+      "questions": [
+        { "id": "q-game-100", "text": "Most popular game engine (starting with U).", "answer": "Unity", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-game-200", "text": "Engine from Epic Games.", "answer": "Unreal Engine", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-game-300", "text": "Digital game distribution service from Valve?", "answer": "Steam", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-game-400", "text": "Primary programming language for Unity development.", "answer": "C#", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-game-500", "text": "First popular video game simulating table tennis.", "answer": "Pong", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_frameworks",
+      "title": "Frameworks",
+      "questions": [
+        { "id": "q-fw-100", "text": "Framework from Google using Dart.", "answer": "Flutter", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-fw-200", "text": "Progressive framework created by Evan You.", "answer": "Vue.js", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-fw-300", "text": "Framework using compilation instead of Virtual DOM (starting with S).", "answer": "Svelte", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-fw-400", "text": "Popular PHP framework (starting with L).", "answer": "Laravel", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-fw-500", "text": "Python framework for 'perfectionists with deadlines'.", "answer": "Django", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_mobile",
+      "title": "Mobile",
+      "questions": [
+        { "id": "q-mob-100", "text": "Programming language for iOS from Apple.", "answer": "Swift", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-mob-200", "text": "Modern language for Android development.", "answer": "Kotlin", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-mob-300", "text": "Facebook technology for cross-platform development.", "answer": "React Native", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-mob-400", "text": "Name of the app store for Android?", "answer": "Google Play", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-mob-500", "text": "Name of the first Android version (starting with A).", "answer": "Alpha", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_languages",
+      "title": "Languages",
+      "questions": [
+        { "id": "q-lang-100", "text": "Programming language named after a snake (but not really).", "answer": "Python", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-lang-200", "text": "Programming language for system software and games (C with pluses).", "answer": "C++", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-lang-300", "text": "Old programming language, COmmon Business-Oriented Language.", "answer": "COBOL", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-lang-400", "text": "Programming language from Microsoft, similar to Java.", "answer": "C#", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-lang-500", "text": "System language from Mozilla, focused on memory safety.", "answer": "Rust", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_ai",
+      "title": "AI & Data",
+      "questions": [
+        { "id": "q-ai-100", "text": "What does AI stand for?", "answer": "Artificial Intelligence", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ai-200", "text": "Most popular chatbot from OpenAI.", "answer": "ChatGPT", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ai-300", "text": "Machine learning library from Google.", "answer": "TensorFlow", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ai-400", "text": "Test for machine's ability to exhibit intelligence?", "answer": "Turing Test", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ai-500", "text": "Neural network architecture underlying GPT (starting with T).", "answer": "Transformer", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_os",
+      "title": "OS",
+      "questions": [
+        { "id": "q-os-100", "text": "Most popular PC OS from Microsoft.", "answer": "Windows", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-os-200", "text": "Kernel underlying Android and Ubuntu.", "answer": "Linux", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-os-300", "text": "OS from Apple for computers?", "answer": "macOS", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-os-400", "text": "Linux command to gain superuser privileges.", "answer": "sudo", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-os-500", "text": "Default file system used in Windows.", "answer": "NTFS", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_hardware",
+      "title": "Hardware",
+      "questions": [
+        { "id": "q-hw-100", "text": "Central Processing Unit (acronym).", "answer": "CPU", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-hw-200", "text": "Random Access Memory (acronym).", "answer": "RAM", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-hw-300", "text": "Graphics Processing Unit (acronym).", "answer": "GPU", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-hw-400", "text": "Main computer board where everything connects.", "answer": "Motherboard", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-hw-500", "text": "Storage type faster than HDD.", "answer": "SSD", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_python",
+      "title": "Python",
+      "questions": [
+        { "id": "q-py-100", "text": "Standard package manager in Python?", "answer": "pip", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-py-200", "text": "Keyword to define a function.", "answer": "def", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-py-300", "text": "Data type for immutable list.", "answer": "tuple", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-py-400", "text": "Method to add element to end of list.", "answer": "append", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-py-500", "text": "Magic method for class object initialization.", "answer": "__init__", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_go",
+      "title": "Go",
+      "questions": [
+        { "id": "q-go-100", "text": "Lightweight threads in Go are called?", "answer": "Goroutines", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-go-200", "text": "Mechanism for data transfer between goroutines.", "answer": "Channels", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-go-300", "text": "Keyword for deferred function call.", "answer": "defer", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-go-400", "text": "What does a function return if a critical error occurs?", "answer": "panic", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-go-500", "text": "Compiled file in Go has extension...", "answer": "exe", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_networking",
+      "title": "Networks",
+      "questions": [
+        { "id": "q-net-100", "text": "Unique computer address in a network.", "answer": "IP address", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-net-200", "text": "Protocol to get IP address by domain name.", "answer": "DNS", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-net-300", "text": "Standard port for HTTP.", "answer": "80", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-net-400", "text": "Which OSI model layer does IP work on?", "answer": "Network", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-net-500", "text": "Protocol with 'handshake' for reliable data transfer.", "answer": "TCP", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_testing",
+      "title": "Testing",
+      "questions": [
+        { "id": "q-test-100", "text": "Testing individual code components.", "answer": "Unit testing", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-test-200", "text": "Testing system without knowing internal structure.", "answer": "Black box", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-test-300", "text": "Testing library in React (starting with J)?", "answer": "Jest", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-test-400", "text": "Checking that old bugs didn't reappear.", "answer": "Regression testing", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-test-500", "text": "Test Driven Development methodology.", "answer": "TDD", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_frontend_tools",
+      "title": "Frontend Tools",
+      "questions": [
+        { "id": "q-ft-100", "text": "Linter for JavaScript.", "answer": "ESLint", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ft-200", "text": "Tool for code formatting.", "answer": "Prettier", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ft-300", "text": "Module bundler, predecessor of Vite.", "answer": "Webpack", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ft-400", "text": "Chrome extension for debugging React.", "answer": "React DevTools", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ft-500", "text": "Library for writing CSS in JS (starting with S).", "answer": "Styled Components", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_backend_tools",
+      "title": "Backend Tools",
+      "questions": [
+        { "id": "q-bt-100", "text": "JS runtime environment on server.", "answer": "Node.js", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-bt-200", "text": "Popular web framework for Node.js.", "answer": "Express", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-bt-300", "text": "Tool for API testing (starting with P).", "answer": "Postman", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-bt-400", "text": "What does M stand for in MERN stack?", "answer": "MongoDB", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-bt-500", "text": "Technology for real-time connections (starting with S).", "answer": "Socket.io", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_soft_skills",
+      "title": "Soft Skills",
+      "questions": [
+        { "id": "q-ss-100", "text": "Agile software development methodology.", "answer": "Agile", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ss-200", "text": "Short daily team meeting.", "answer": "Daily / Stand-up", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ss-300", "text": "Process of code verification by colleagues.", "answer": "Code Review", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ss-400", "text": "Task board name (starting with T)?", "answer": "Trello", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ss-500", "text": "Ability to understand own and others' emotions.", "answer": "Emotional Intelligence", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_crypto",
+      "title": "Cryptography",
+      "questions": [
+        { "id": "q-cr-100", "text": "First and most famous cryptocurrency.", "answer": "Bitcoin", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-cr-200", "text": "Distributed data ledger.", "answer": "Blockchain", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-cr-300", "text": "Encryption type with two keys: public and private.", "answer": "Asymmetric", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-cr-400", "text": "Process of creating new blocks in blockchain.", "answer": "Mining", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-cr-500", "text": "Unique digital certificate on blockchain.", "answer": "NFT", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_devops",
+      "title": "DevOps",
+      "questions": [
+        { "id": "q-do-100", "text": "Continuous Integration and Delivery (acronym).", "answer": "CI/CD", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-do-200", "text": "Infrastructure automation tool (starting with A).", "answer": "Ansible", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-do-300", "text": "Approach 'Infrastructure as Code'?", "answer": "IaC", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-do-400", "text": "Popular monitoring tool (starting with G).", "answer": "Grafana", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-do-500", "text": "Log management tool (starting with E).", "answer": "ELK Stack", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_cloud",
+      "title": "Cloud",
+      "questions": [
+        { "id": "q-cl-100", "text": "Cloud platform from Amazon.", "answer": "AWS", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-cl-200", "text": "Cloud from Microsoft.", "answer": "Azure", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-cl-300", "text": "Model 'Software as a Service'.", "answer": "SaaS", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-cl-400", "text": "OS-level virtualization technology.", "answer": "Containerization", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-cl-500", "text": "Serverless computing in AWS.", "answer": "Lambda", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_uxui",
+      "title": "UX/UI",
+      "questions": [
+        { "id": "q-ux-100", "text": "Interface design tool #1.", "answer": "Figma", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-ux-200", "text": "What does U stand for in UI?", "answer": "User", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-ux-300", "text": "Schematic interface representation without design.", "answer": "Wireframe", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-ux-400", "text": "Method of comparing two interface variants.", "answer": "A/B testing", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-ux-500", "text": "System of rules and components for creating interfaces.", "answer": "Design System", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_linux",
+      "title": "Linux CMD",
+      "questions": [
+        { "id": "q-lc-100", "text": "Command to print working directory.", "answer": "pwd", "value": 100, "type": "normal", "isAnswered": false },
+        { "id": "q-lc-200", "text": "Command to create a new folder.", "answer": "mkdir", "value": 200, "type": "normal", "isAnswered": false },
+        { "id": "q-lc-300", "text": "Command to search text in files.", "answer": "grep", "value": 300, "type": "normal", "isAnswered": false },
+        { "id": "q-lc-400", "text": "Command to change file permissions.", "answer": "chmod", "value": 400, "type": "normal", "isAnswered": false },
+        { "id": "q-lc-500", "text": "Command to view file content.", "answer": "cat", "value": 500, "type": "normal", "isAnswered": false }
+      ]
+    },
+    {
+      "id": "pool_blitz",
+      "title": "Blitz Questions",
+      "questions": [
+        { "id": "q-blitz-100", "text": "Blitz: JS Basics", "answer": "", "value": 100, "type": "blitz", "isAnswered": false, "blitzTimeLimit": 60, "subQuestions": [
+          { "text": "What type does typeof null return?", "answer": "object" },
+          { "text": "Function calling itself?", "answer": "Recursion" },
+          { "text": "Method adding element to array end?", "answer": "push" }
+        ]},
+        { "id": "q-blitz-200", "text": "Blitz: React Hooks", "answer": "", "value": 200, "type": "blitz", "isAnswered": false, "blitzTimeLimit": 60, "subQuestions": [
+          { "text": "Hook for state management?", "answer": "useState" },
+          { "text": "Hook for side effects?", "answer": "useEffect" },
+          { "text": "Hook for context?", "answer": "useContext" }
+        ]},
+        { "id": "q-blitz-300", "text": "Blitz: CSS Properties", "answer": "", "value": 300, "type": "blitz", "isAnswered": false, "blitzTimeLimit": 60, "subQuestions": [
+          { "text": "Property for text color?", "answer": "color" },
+          { "text": "Property for bold text?", "answer": "font-weight" },
+          { "text": "Property for padding?", "answer": "padding" }
+        ]},
+        { "id": "q-blitz-400", "text": "Blitz: Internet Protocols", "answer": "", "value": 400, "type": "blitz", "isAnswered": false, "blitzTimeLimit": 60, "subQuestions": [
+          { "text": "Secure transfer protocol?", "answer": "HTTPS" },
+          { "text": "Protocol getting IP from domain?", "answer": "DNS" },
+          { "text": "Protocol with 'handshake'?", "answer": "TCP" }
+        ]},
+        { "id": "q-blitz-500", "text": "Blitz: Databases", "answer": "", "value": 500, "type": "blitz", "isAnswered": false, "blitzTimeLimit": 60, "subQuestions": [
+          { "text": "Open source relational DB?", "answer": "PostgreSQL" },
+          { "text": "DB type like MongoDB?", "answer": "NoSQL" },
+          { "text": "Mechanism to speed up search?", "answer": "Index" }
+        ]}
+      ]
+    }
+  ],
+  "finalPool": [
+    { "id": "final-1", "category": "Literature", "text": "Who wrote 'War and Peace'?", "answer": "Leo Tolstoy" },
+    { "id": "final-2", "category": "Science", "text": "Lightest chemical element.", "answer": "Hydrogen" },
+    { "id": "final-3", "category": "Space", "text": "What is our galaxy called?", "answer": "Milky Way" },
+    { "id": "final-4", "category": "Geography", "text": "Largest ocean on Earth.", "answer": "Pacific" },
+    { "id": "final-5", "category": "History", "text": "In what year was the first human space flight?", "answer": "1961" },
+    { "id": "final-6", "category": "Art", "text": "Author of 'Mona Lisa'.", "answer": "Leonardo da Vinci" },
+    { "id": "final-7", "category": "Cinema", "text": "Which movie won the first 'Oscar' for Best Picture?", "answer": "Wings" },
+    { "id": "final-8", "category": "Biology", "text": "What is the process of plants getting energy from light called?", "answer": "Photosynthesis" },
+    { "id": "final-9", "category": "Music", "text": "How many symphonies did Ludwig van Beethoven write?", "answer": "9" }
+  ]
+}

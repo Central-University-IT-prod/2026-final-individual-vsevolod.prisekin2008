@@ -1,0 +1,17 @@
+export const blitz = {
+  blitz_mode: "BLITZ MODE",
+  blitz_description: "Answer quickly to get more points!",
+  blitz_input_placeholder: "Enter answer...",
+  blitz_success: "VICTORY!",
+  blitz_fail: "FAILURE!",
+  blitz_correct_count: "correct",
+  blitz_from: "out of",
+  blitz_title: "Blitz",
+  blitz_title_prefix: "BLITZ!",
+  blitz_start: "START",
+  blitz_error_no_active_player: "Error: No active player",
+  blitz_enter_answer: "Enter answer...",
+  blitz_victory: "VICTORY!",
+  blitz_failure: "FAILURE!",
+  blitz_correct_out_of: "{correct} out of {total} correct",
+};

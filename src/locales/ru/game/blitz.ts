@@ -1,0 +1,17 @@
+export const blitz = {
+  blitz_mode: "БЛИЦ-РЕЖИМ",
+  blitz_description: "Отвечай быстро, чтобы получить больше очков!",
+  blitz_input_placeholder: "Введите ответ...",
+  blitz_success: "ПОБЕДА!",
+  blitz_victory: "ПОБЕДА!",
+  blitz_fail: "ПРОВАЛ!",
+  blitz_failure: "ПРОВАЛ!",
+  blitz_correct_count: "правильных",
+  blitz_from: "из",
+  blitz_correct_out_of: "Правильно: {correct} из {total}",
+  blitz_start: "НАЧАТЬ",
+  blitz_title_prefix: "БЛИЦ",
+  blitz_enter_answer: "Введите ответ...",
+  blitz_error_no_active_player: "Нет активного игрока",
+  blitz_title: "Блиц",
+};
